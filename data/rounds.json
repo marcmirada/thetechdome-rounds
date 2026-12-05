@@ -1,0 +1,1349 @@
+{
+  "source": "The Tech Dome Monitor",
+  "url": "https://thetechdome.com/monitor/",
+  "license": "CC BY 4.0 (credit: The Tech Dome)",
+  "updated": "2026-12-05",
+  "rounds": [
+    {
+      "date": "2026-12-03",
+      "startup": "Staria Technologies",
+      "city": "Córdoba",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": null,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Fundalogy (Fundación Unicaja)"
+      ],
+      "description": "Off-grid smart solar lighting systems for outdoor spaces",
+      "story": null
+    },
+    {
+      "date": "2026-12-03",
+      "startup": "Suprema",
+      "city": "Rome",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 25000000,
+      "stage": "seed",
+      "lead_investors": [
+        "Vsquared Ventures",
+        "Balderton Capital"
+      ],
+      "other_investors": [
+        "Logos",
+        "201",
+        "Tech4Planet",
+        "CDP Venture Capital",
+        "2100",
+        "United Ventures",
+        "Connect Ventures",
+        "Vento",
+        "Entropy Industrial"
+      ],
+      "description": "High-temperature superconducting tape for fusion reactors, power grids and data centres",
+      "story": null
+    },
+    {
+      "date": "2026-12-02",
+      "startup": "ELE Biotech",
+      "city": "Madrid",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": null,
+      "stage": "seed",
+      "lead_investors": [],
+      "other_investors": [
+        "Bolboreta Innova",
+        "Business angels"
+      ],
+      "description": "Blood test to help detect dementia and prioritise patients for specialists",
+      "story": null
+    },
+    {
+      "date": "2026-12-02",
+      "startup": "Zero Industries",
+      "city": "Toulouse",
+      "country": "France",
+      "founders_from": "Portugal",
+      "amount_eur": 3200000,
+      "stage": "seed",
+      "lead_investors": [
+        "Expeditions"
+      ],
+      "other_investors": [],
+      "description": "Navigation system that lets military drones fly without GPS",
+      "story": null
+    },
+    {
+      "date": "2026-12-01",
+      "startup": "Zyon Helmets",
+      "city": "Madrid",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 1700000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [],
+      "description": "Motorcycle helmet that filters the air the rider breathes",
+      "story": null
+    },
+    {
+      "date": "2026-12-01",
+      "startup": "Kelo",
+      "city": null,
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 1200000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Plus Partners"
+      ],
+      "other_investors": [
+        "Decelera",
+        "Vaddin AM"
+      ],
+      "description": "AI agents that handle real estate asset management tasks",
+      "story": "https://thetechdome.com/kelo-raises-1-2m/"
+    },
+    {
+      "date": "2026-12-01",
+      "startup": "Newtwen",
+      "city": "Padua",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 7500000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Future Energy Ventures"
+      ],
+      "other_investors": [
+        "Orano Venture Fund (managed by Supernova)",
+        "Join Capital",
+        "CDP Venture Capital (Fondo Acceleratori)"
+      ],
+      "description": "Software that builds runtime simulation models running directly on microcontrollers, to estimate unmeasured parameters and improve product reliability",
+      "story": "https://thetechdome.com/newtwen-raises-7-5m/"
+    },
+    {
+      "date": "2026-11-30",
+      "startup": "Now Vision",
+      "city": "Pescara",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 2000000,
+      "stage": "pre-seed",
+      "lead_investors": [
+        "Techshop Capital"
+      ],
+      "other_investors": [
+        "CDP Venture Capital (CrossConnect)",
+        "construction-sector business angels"
+      ],
+      "description": "AI that checks construction-site progress remotely against plans, costs and schedules using 360-degree camera and phone images",
+      "story": "https://thetechdome.com/now-vision-raises-2m-pre-seed/"
+    },
+    {
+      "date": "2026-11-27",
+      "startup": "ComexSoft",
+      "city": "San Sebastián",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 100000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Eatable Adventures"
+      ],
+      "other_investors": [],
+      "description": "Market intelligence and data analytics for food manufacturers and distributors",
+      "story": null
+    },
+    {
+      "date": "2026-11-27",
+      "startup": "Lampsy Health",
+      "city": null,
+      "country": "Portugal",
+      "founders_from": null,
+      "amount_eur": null,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Fundação Ageas",
+        "Portugal Ventures"
+      ],
+      "other_investors": [
+        "Angels Way",
+        "Phira Ventures",
+        "Business angels"
+      ],
+      "description": "Bedside lamp with a camera that detects night-time epileptic seizures without wearables",
+      "story": null
+    },
+    {
+      "date": "2026-11-25",
+      "startup": "Permut",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 3000000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Next Tier Ventures"
+      ],
+      "other_investors": [
+        "Masia",
+        "Decelera",
+        "Secways",
+        "Cleo Capital",
+        "Badebles"
+      ],
+      "description": "Platform to build, deploy and manage customer-facing agents across web, social media and email",
+      "story": "https://thetechdome.com/permut-raises-3m/"
+    },
+    {
+      "date": "2026-11-24",
+      "startup": "Undara Bio",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 4150000,
+      "stage": "seed",
+      "lead_investors": [
+        "Invivo Partners"
+      ],
+      "other_investors": [
+        "ICF Venture Tech II (Institut Català de Finances)",
+        "BStartup Banco Sabadell"
+      ],
+      "description": "Biotech developing programmable cell therapies for cancer, starting with glioblastoma",
+      "story": "https://thetechdome.com/undara-bio-raises-4-15m-seed/"
+    },
+    {
+      "date": "2026-11-24",
+      "startup": "Reversa",
+      "city": "Madrid",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 750000,
+      "stage": "pre-seed",
+      "lead_investors": [
+        "itnig"
+      ],
+      "other_investors": [],
+      "description": "Platform that tracks regulatory change across countries and automates compliance work for companies and law firms",
+      "story": null
+    },
+    {
+      "date": "2026-11-19",
+      "startup": "Devengo",
+      "city": null,
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": null,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Mutua Madrileña (Mutua Ventures)",
+        "Banco Sabadell",
+        "Bankinter",
+        "Telefónica",
+        "TheVentureCity"
+      ],
+      "description": "API for instant account-to-account payments, including cross-border and payments for AI agents",
+      "story": null
+    },
+    {
+      "date": "2026-11-19",
+      "startup": "Wilco",
+      "city": null,
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 2500000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Samaipata"
+      ],
+      "other_investors": [
+        "Abac Nest"
+      ],
+      "description": "AI agents for healthcare clinics that guide patients from first enquiry to accepting a treatment plan",
+      "story": "https://thetechdome.com/wilco-raises-2-5m/"
+    },
+    {
+      "date": "2026-11-17",
+      "startup": "Fermat",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 7260000,
+      "stage": "seed",
+      "lead_investors": [
+        "Kibo Ventures",
+        "Lunar Ventures"
+      ],
+      "other_investors": [
+        "PROfounders Capital",
+        "Masia Ventures",
+        "Blue Wire Capital",
+        "Common Magic",
+        "Betaworks",
+        "Dídac Lee"
+      ],
+      "description": "Platform for fashion designers that turns sketches and moodboards into renders and factory-ready production specs",
+      "story": "https://thetechdome.com/fermat-raises-8m-seed/"
+    },
+    {
+      "date": "2026-11-17",
+      "startup": "Palm Health",
+      "city": "Rome",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 1250000,
+      "stage": "pre-seed",
+      "lead_investors": [
+        "TechShop Capital",
+        "Exceptional Ventures"
+      ],
+      "other_investors": [
+        "Vento",
+        "Moffu Labs",
+        "Business angels"
+      ],
+      "description": "Family health companion app that keeps children's medical history in one place and answers parents' questions from pediatric guidelines",
+      "story": "https://thetechdome.com/palm-raises-1-25m-pre-seed/"
+    },
+    {
+      "date": "2026-11-17",
+      "startup": "Blyn",
+      "city": null,
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 750000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "IRiS"
+      ],
+      "other_investors": [],
+      "description": "Platform that organizes and protects personal assets and inheritance paperwork in one place",
+      "story": null
+    },
+    {
+      "date": "2026-11-16",
+      "startup": "Stark Future",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 150000000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Highland Europe"
+      ],
+      "other_investors": [
+        "1GT (Morgan Stanley Investment Management)",
+        "Axon Partners Group"
+      ],
+      "description": "Electric off-road motorcycles built at its own factory near Barcelona",
+      "story": "https://thetechdome.com/stark-future-raises-150m/"
+    },
+    {
+      "date": "2026-11-16",
+      "startup": "Valeria",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 5500000,
+      "stage": "seed",
+      "lead_investors": [
+        "BlackFin Capital Partners"
+      ],
+      "other_investors": [
+        "VentureFriends",
+        "Fortino Ventures",
+        "GoHub Ventures"
+      ],
+      "description": "Payroll and HR platform for companies with high staff turnover",
+      "story": "https://thetechdome.com/valeria-raises-5-5m-seed/"
+    },
+    {
+      "date": "2026-11-16",
+      "startup": "Mosaico",
+      "city": "Parma",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 7500000,
+      "stage": "seed",
+      "lead_investors": [
+        "United Ventures"
+      ],
+      "other_investors": [
+        "OpenOcean",
+        "Connect Ventures"
+      ],
+      "description": "Open-source data platform that organises sensor data for robotics and physical AI teams",
+      "story": "https://thetechdome.com/mosaico-raises-7-5m-seed/"
+    },
+    {
+      "date": "2026-11-12",
+      "startup": "Nebuly",
+      "city": null,
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 18950000,
+      "stage": "series-a",
+      "lead_investors": [
+        "Planven"
+      ],
+      "other_investors": [
+        "Exor Ventures",
+        "Tenacity Capital",
+        "TGVG Capital",
+        "Fastweb+Vodafone (Founders Factory)",
+        "CDP Venture Capital"
+      ],
+      "description": "Platform that measures how much value companies get from their AI agents",
+      "story": null
+    },
+    {
+      "date": "2026-11-12",
+      "startup": "DNAswitch",
+      "city": "Padova",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 500000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "BII Catalyst Fund for Italy I (Panakes Partners and BioInnovation Institute)"
+      ],
+      "description": "Gene therapy for Huntington's disease that switches on neurons' own defences",
+      "story": null
+    },
+    {
+      "date": "2026-11-12",
+      "startup": "Votum Labs",
+      "city": "Murcia",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 1200000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Family offices from the Región de Murcia (unnamed)"
+      ],
+      "description": "Biotech lab that develops science-based health products for pharmacies and vets",
+      "story": "https://thetechdome.com/votum-labs-raises-1-2m/"
+    },
+    {
+      "date": "2026-11-11",
+      "startup": "Extraflow",
+      "city": null,
+      "country": "Portugal",
+      "founders_from": null,
+      "amount_eur": 50000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Angels Way"
+      ],
+      "other_investors": [],
+      "description": "Software agents that turn customer orders from emails, messages and photos into entries in business systems",
+      "story": null
+    },
+    {
+      "date": "2026-11-11",
+      "startup": "Clara",
+      "city": null,
+      "country": "Portugal",
+      "founders_from": null,
+      "amount_eur": 50000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Angels Way"
+      ],
+      "other_investors": [],
+      "description": "Treasury software for small businesses that tracks receivables, payments and bank reconciliation",
+      "story": null
+    },
+    {
+      "date": "2026-11-11",
+      "startup": "Revolv Space",
+      "city": "Turin",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 5000000,
+      "stage": "series-a",
+      "lead_investors": [
+        "Deep Ocean Capital SGR (Deep Blue Ventures, Deep Blue Space Ventures)"
+      ],
+      "other_investors": [
+        "Primo Capital SGR (Primo Space)",
+        "CDP Venture Capital (Fondo Acceleratori)",
+        "Sole Ventures"
+      ],
+      "description": "Makes the motion and power systems that point and deploy parts of small satellites",
+      "story": "https://thetechdome.com/revolv-space-raises-5m/"
+    },
+    {
+      "date": "2026-11-10",
+      "startup": "Neobe Therapeutics",
+      "city": "Stevenage",
+      "country": "United Kingdom",
+      "founders_from": "Portugal",
+      "amount_eur": 6100000,
+      "stage": "seed",
+      "lead_investors": [
+        "ARC Ventures"
+      ],
+      "other_investors": [
+        "Faber",
+        "Macmillan Ventures",
+        "Proven Connect",
+        "Empirical Ventures",
+        "2048 Ventures"
+      ],
+      "description": "Engineered bacteria that break down the tissue around solid tumours so cancer drugs can reach them",
+      "story": "https://thetechdome.com/neobe-therapeutics-raises-6-1m/"
+    },
+    {
+      "date": "2026-11-10",
+      "startup": "Ploot",
+      "city": "Valencia",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 400000,
+      "stage": "seed",
+      "lead_investors": [
+        "Angels Capital"
+      ],
+      "other_investors": [
+        "Juan Pablo Tejela (Metricool)"
+      ],
+      "description": "Sales software that spots buying signals and turns them into meetings",
+      "story": null
+    },
+    {
+      "date": "2026-11-09",
+      "startup": "Durcal",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 3000000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Adrián Cheb Terrab (Brava Investments)"
+      ],
+      "description": "Smartwatch-based telecare service that alerts families and carers when older people need help",
+      "story": "https://thetechdome.com/durcal-raises-3m/"
+    },
+    {
+      "date": "2026-11-06",
+      "startup": "Momoven",
+      "city": "Castellón",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": null,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Javier Martínez (ex Hawkers)",
+        "Álex Márquez"
+      ],
+      "description": "Peer-to-peer platform to rent motorbikes from owners and rental shops",
+      "story": null
+    },
+    {
+      "date": "2026-11-05",
+      "startup": "BIOM",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 2000000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Swanlaab Innvierte Agrifood Tech Fund"
+      ],
+      "other_investors": [
+        "BeAble Capital"
+      ],
+      "description": "Biotech that keeps farm microbes alive and active, with a treatment against the bacterium killing olive and almond trees",
+      "story": "https://thetechdome.com/biom-raises-2m/"
+    },
+    {
+      "date": "2026-11-05",
+      "startup": "Kabilio",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 10000000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Picus Capital",
+        "Visionaries Club"
+      ],
+      "other_investors": [
+        "CDTI"
+      ],
+      "description": "AI accounting layer for Spain's small accounting firms",
+      "story": "https://thetechdome.com/kabilio-raises-10m/"
+    },
+    {
+      "date": "2026-11-04",
+      "startup": "Revel",
+      "city": "Madrid",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": null,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Openbank"
+      ],
+      "other_investors": [
+        "DTE Capital",
+        "Citi"
+      ],
+      "description": "Digital car rental and subscription platform",
+      "story": null
+    },
+    {
+      "date": "2026-11-04",
+      "startup": "Titan OS",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": null,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Highland Europe",
+        "Mangrove Capital Partners"
+      ],
+      "description": "Operating system for smart TVs",
+      "story": null
+    },
+    {
+      "date": "2026-11-03",
+      "startup": "Granter",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "founders_from": null,
+      "amount_eur": 1600000,
+      "stage": "seed",
+      "lead_investors": [
+        "3XP Global (Impact Innovation Fund)"
+      ],
+      "other_investors": [
+        "Celtis Venture Partners",
+        "Deel",
+        "Gateway Ventures"
+      ],
+      "description": "AI platform that finds and files public funding for companies",
+      "story": "https://thetechdome.com/granter-raises-1-6m/"
+    },
+    {
+      "date": "2026-11-03",
+      "startup": "CyberKord",
+      "city": "Milan",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 2700000,
+      "stage": "pre-seed",
+      "lead_investors": [
+        "360 Capital"
+      ],
+      "other_investors": [
+        "Addendum Capital",
+        "Plus Partners",
+        "Vento"
+      ],
+      "description": "AI that takes IT and security teams from alert to fix",
+      "story": "https://thetechdome.com/cyberkord-raises-2-7m-pre-seed/"
+    },
+    {
+      "date": "2026-10-29",
+      "startup": "YK-Robotics",
+      "city": null,
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 1000000,
+      "stage": "seed",
+      "lead_investors": [
+        "Draper B1",
+        "First Drop"
+      ],
+      "other_investors": [
+        "BStartup",
+        "Coben Ventures",
+        "Elephant Capital",
+        "PnP USA"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-29",
+      "startup": "FitnessKPI",
+      "city": "Granada",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 1300000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Angels Capital",
+        "Encomenda Capital"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-29",
+      "startup": "Talky",
+      "city": "Madrid",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 1500000,
+      "stage": "pre-seed",
+      "lead_investors": [],
+      "other_investors": [
+        "HelloWorld",
+        "Silence VC",
+        "Motive Force",
+        "Sebastián Gunningham",
+        "Paul Golbaum",
+        "Javier Morenés"
+      ],
+      "description": "AI that learns each company's unwritten accounting rules",
+      "story": "https://thetechdome.com/talky-raises-1-5m-pre-seed/"
+    },
+    {
+      "date": "2026-10-29",
+      "startup": "Allox",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 9400000,
+      "stage": "seed",
+      "lead_investors": [
+        "Asabys"
+      ],
+      "other_investors": [
+        "CDTI",
+        "ICF"
+      ],
+      "description": "Biotech spin-off of Barcelona's CRG finding hidden targets inside proteins",
+      "story": "https://thetechdome.com/allox-raises-9-4m-seed/"
+    },
+    {
+      "date": "2026-10-29",
+      "startup": "Argotec",
+      "city": "Turin",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 50000000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Nuo"
+      ],
+      "other_investors": [],
+      "description": "Space company",
+      "story": null
+    },
+    {
+      "date": "2026-10-28",
+      "startup": "Artiso",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 3000000,
+      "stage": "pre-seed",
+      "lead_investors": [
+        "Criteria Venture Tech"
+      ],
+      "other_investors": [
+        "Swanlaab",
+        "Bynd Venture Capital",
+        "Lookup Ventures",
+        "David Tomás"
+      ],
+      "description": "AI operating system for fashion design teams",
+      "story": "https://thetechdome.com/artiso-raises-3m-pre-seed/"
+    },
+    {
+      "date": "2026-10-28",
+      "startup": "Testbusters",
+      "city": "Milan",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 1500000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Smart Capital"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-28",
+      "startup": "Magic Vision",
+      "city": "Meda",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 600000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Business Angels",
+        "SixS"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-28",
+      "startup": "Promethence",
+      "city": "Milan",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 200000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Quantum Italia"
+      ],
+      "other_investors": [],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-27",
+      "startup": "OmniWallet",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 220000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-27",
+      "startup": "Agora Labs",
+      "city": "Rome",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 4300000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "P101 SGR"
+      ],
+      "other_investors": [
+        "Infinite Five",
+        "Mussetto family"
+      ],
+      "description": "Federated platform for hospital data that never leaves the hospital",
+      "story": "https://thetechdome.com/agora-labs-raises-4-3m/"
+    },
+    {
+      "date": "2026-10-23",
+      "startup": "Beyond Vision",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "founders_from": null,
+      "amount_eur": 28000000,
+      "stage": "series-a",
+      "lead_investors": [
+        "Índico Capital Partners",
+        "Lince Capital"
+      ],
+      "other_investors": [
+        "ActiveCap"
+      ],
+      "description": "Drones",
+      "story": null
+    },
+    {
+      "date": "2026-10-23",
+      "startup": "RawData",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 1000000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Swanlaab Innvierte Agrifood Tech Fund"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-23",
+      "startup": "Intuitivo",
+      "city": "Porto",
+      "country": "Portugal",
+      "founders_from": null,
+      "amount_eur": 1350000,
+      "stage": "seed",
+      "lead_investors": [],
+      "other_investors": [
+        "3xP Global",
+        "Angels Way",
+        "Techstars",
+        "COREangels",
+        "Caixa Capital"
+      ],
+      "description": "Edtech for teacher assessment, expanding to Brazil",
+      "story": null
+    },
+    {
+      "date": "2026-10-22",
+      "startup": "Ratel",
+      "city": "Milan",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 890000,
+      "stage": "pre-seed",
+      "lead_investors": [
+        "Italian Founders Fund"
+      ],
+      "other_investors": [
+        "Angel Invest"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-22",
+      "startup": "Hausum",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 500000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "DIROCA",
+        "Spicy4tuna"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-21",
+      "startup": "Rulen",
+      "city": null,
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 1800000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "VC Partners"
+      ],
+      "other_investors": [
+        "Growth Engine",
+        "AME Ventures",
+        "Zest",
+        "Alpha Venture"
+      ],
+      "description": "AI for tax compliance",
+      "story": null
+    },
+    {
+      "date": "2026-10-20",
+      "startup": "FlamAid",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 1000000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-20",
+      "startup": "Ganiga",
+      "city": "Pisa",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 1500000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Vivenda"
+      ],
+      "other_investors": [
+        "NextSTEP"
+      ],
+      "description": "AI against food waste",
+      "story": null
+    },
+    {
+      "date": "2026-10-20",
+      "startup": "Remolonas",
+      "city": "Valladolid",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 2100000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Clave Capital",
+        "Eoniq",
+        "Sego Venture"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-19",
+      "startup": "Linkener",
+      "city": "Valencia",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 7500000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Klima Energy Transition Fund (Alantra)"
+      ],
+      "other_investors": [
+        "GoHub Ventures"
+      ],
+      "description": "Energy management",
+      "story": null
+    },
+    {
+      "date": "2026-10-15",
+      "startup": "Constrik",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 350000,
+      "stage": "pre-seed",
+      "lead_investors": [],
+      "other_investors": [
+        "Plus Partners"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-15",
+      "startup": "Kompanion",
+      "city": null,
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 800000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [],
+      "description": "Accounting firm that sells results to small businesses",
+      "story": "https://thetechdome.com/kompanion-raises-800k/"
+    },
+    {
+      "date": "2026-10-15",
+      "startup": "Harbor",
+      "city": "San Francisco",
+      "country": "United States",
+      "founders_from": "Spain",
+      "amount_eur": 8900000,
+      "stage": "seed",
+      "lead_investors": [
+        "Base10 Partners"
+      ],
+      "other_investors": [
+        "8VC",
+        "Abstract"
+      ],
+      "description": "Risk and governance layer for companies' AI agents, founded by four Spaniards",
+      "story": "https://thetechdome.com/harbor-raises-8-9m-seed/"
+    },
+    {
+      "date": "2026-10-14",
+      "startup": "Qilimanjaro Quantum Tech",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 19600000,
+      "stage": "series-a",
+      "lead_investors": [
+        "Indra Group"
+      ],
+      "other_investors": [
+        "SETT"
+      ],
+      "description": "Quantum computing",
+      "story": null
+    },
+    {
+      "date": "2026-10-14",
+      "startup": "Baker",
+      "city": null,
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 525000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [],
+      "description": "Paid media agency rebuilt around automation",
+      "story": "https://thetechdome.com/baker-raises-525k/"
+    },
+    {
+      "date": "2026-10-14",
+      "startup": "Ruit",
+      "city": "Valencia",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 880000,
+      "stage": "pre-seed",
+      "lead_investors": [],
+      "other_investors": [
+        "Abac Nest"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-13",
+      "startup": "Cofrai",
+      "city": "Madrid",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 2600000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Swanlaab Venture Factory",
+        "DFF Ventures"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-13",
+      "startup": "Causa Prima",
+      "city": "Madrid",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 18000000,
+      "stage": "seed",
+      "lead_investors": [
+        "Base10 Partners"
+      ],
+      "other_investors": [
+        "FJ Labs",
+        "KFund",
+        "Creandum",
+        "QED Investors",
+        "Borusan Ventures"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-13",
+      "startup": "ID Finance",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 45000000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Spice Expeditions",
+        "WashU",
+        "Kingsway Capital"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-09",
+      "startup": "Mothium",
+      "city": "Seville",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 1000000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Arcano Partners",
+        "Fundalogy"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-09",
+      "startup": "Autentic AI",
+      "city": null,
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 1500000,
+      "stage": "pre-seed",
+      "lead_investors": [
+        "Acurio Ventures",
+        "Baobab Ventures"
+      ],
+      "other_investors": [],
+      "description": "AI market research that asks consumers why",
+      "story": "https://thetechdome.com/autentic-ai-raises-1-5m-pre-seed/"
+    },
+    {
+      "date": "2026-10-06",
+      "startup": "SimpL",
+      "city": "Milan",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 1200000,
+      "stage": "pre-seed",
+      "lead_investors": [
+        "Techshop Capital"
+      ],
+      "other_investors": [
+        "Vento Ventures"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-06",
+      "startup": "Niubiq",
+      "city": "Castellón",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 410000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Angels Capital"
+      ],
+      "other_investors": [
+        "CEEI Castellón",
+        "Elephant",
+        "Órbita Investment Club"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-06",
+      "startup": "SafeLoc Systems",
+      "city": "San Sebastián",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 1400000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Kutxa Fundazioa",
+        "Basque Tek Ventures",
+        "BeAble Capital"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-05",
+      "startup": "Ardeevo",
+      "city": "Rome",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 150000,
+      "stage": "pre-seed",
+      "lead_investors": [],
+      "other_investors": [
+        "ZNEXT"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-05",
+      "startup": "TextYess",
+      "city": "Milan",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 4000000,
+      "stage": "seed",
+      "lead_investors": [
+        "Italian Founders Fund"
+      ],
+      "other_investors": [
+        "VC Partners",
+        "Entourage"
+      ],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-05",
+      "startup": "Plesh",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 3750000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Ibai Llanos",
+        "Gerard Piqué"
+      ],
+      "other_investors": [],
+      "description": null,
+      "story": null
+    },
+    {
+      "date": "2026-10-01",
+      "startup": "FRANK",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "founders_from": null,
+      "amount_eur": 2900000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Armilar",
+        "Start Ventures"
+      ],
+      "other_investors": [],
+      "description": "Automates insurance back-office work",
+      "story": null
+    },
+    {
+      "date": "2026-10-01",
+      "startup": "Computis",
+      "city": "Milan",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 2000000,
+      "stage": "pre-seed",
+      "lead_investors": [
+        "Techshop Capital"
+      ],
+      "other_investors": [
+        "Heartfelt",
+        "Zanichelli Venture",
+        "Vento",
+        "Alecla7"
+      ],
+      "description": "AI accounting software",
+      "story": null
+    },
+    {
+      "date": "2026-10-01",
+      "startup": "Seamoretech",
+      "city": "Porto",
+      "country": "Portugal",
+      "founders_from": null,
+      "amount_eur": 1100000,
+      "stage": "seed",
+      "lead_investors": [],
+      "other_investors": [
+        "7Seas Capital",
+        "Crédito Agrícola"
+      ],
+      "description": "Recovers freshwater and minerals from desalination brine",
+      "story": null
+    }
+  ]
+}
