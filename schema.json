@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/marcmirada/thetechdome-rounds/blob/main/schema.json",
+  "title": "The Tech Dome funding rounds",
+  "type": "object",
+  "required": ["source", "url", "license", "updated", "rounds"],
+  "properties": {
+    "source": { "type": "string" },
+    "url": { "type": "string" },
+    "license": { "type": "string" },
+    "updated": { "type": "string", "format": "date" },
+    "rounds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "startup", "country", "stage", "lead_investors", "other_investors"],
+        "properties": {
+          "date": { "type": "string", "format": "date" },
+          "startup": { "type": "string" },
+          "city": { "type": ["string", "null"] },
+          "country": { "type": "string" },
+          "founders_from": { "type": ["string", "null"] },
+          "amount_eur": { "type": ["number", "null"] },
+          "stage": { "type": "string" },
+          "lead_investors": { "type": "array", "items": { "type": "string" } },
+          "other_investors": { "type": "array", "items": { "type": "string" } },
+          "description": { "type": ["string", "null"] },
+          "story": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}
