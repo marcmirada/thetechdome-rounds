@@ -2,7 +2,7 @@
   "source": "The Tech Dome Monitor",
   "url": "https://thetechdome.com/monitor/",
   "license": "CC BY 4.0 (credit: The Tech Dome)",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "rounds": [
     {
       "date": "2026-12-03",
@@ -43,7 +43,7 @@
         "Entropy Industrial"
       ],
       "description": "High-temperature superconducting tape for fusion reactors, power grids and data centres",
-      "story": null
+      "story": "https://thetechdome.com/suprema-raises-25m-seed/"
     },
     {
       "date": "2026-12-02",
@@ -74,7 +74,7 @@
       ],
       "other_investors": [],
       "description": "Navigation system that lets military drones fly without GPS",
-      "story": null
+      "story": "https://thetechdome.com/zero-industries-raises-3-2m-seed/"
     },
     {
       "date": "2026-12-01",
@@ -85,9 +85,11 @@
       "amount_eur": 1700000,
       "stage": "unspecified",
       "lead_investors": [],
-      "other_investors": [],
+      "other_investors": [
+        "Family offices and private investors (not named)"
+      ],
       "description": "Motorcycle helmet that filters the air the rider breathes",
-      "story": null
+      "story": "https://thetechdome.com/zyon-helmets-raises-1-7m/"
     },
     {
       "date": "2026-12-01",
@@ -125,6 +127,24 @@
       ],
       "description": "Software that builds runtime simulation models running directly on microcontrollers, to estimate unmeasured parameters and improve product reliability",
       "story": "https://thetechdome.com/newtwen-raises-7-5m/"
+    },
+    {
+      "date": "2026-11-30",
+      "startup": "InspectRail",
+      "city": "San Sebastián",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": null,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Basque Tek Ventures (SPRI Group)",
+        "EASO Ventures",
+        "Pinama Capital",
+        "EONIQ Fund"
+      ],
+      "description": "Onboard sensors and computer vision that turn any in-service train into an inspection train for track and overhead lines",
+      "story": null
     },
     {
       "date": "2026-11-30",
