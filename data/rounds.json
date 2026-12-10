@@ -2,8 +2,25 @@
   "source": "The Tech Dome Monitor",
   "url": "https://thetechdome.com/monitor/",
   "license": "CC BY 4.0 (credit: The Tech Dome)",
-  "updated": "2026-12-06",
+  "updated": "2026-12-10",
   "rounds": [
+    {
+      "date": "2026-12-10",
+      "startup": "ZeroPact",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "founders_from": null,
+      "amount_eur": 600000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Caixa Capital"
+      ],
+      "other_investors": [
+        "1520 Innovation Fund (CTT, managed by Iberis Capital)"
+      ],
+      "description": "Calculates the environmental footprint of product catalogs and shipments and generates digital product passports.",
+      "story": null
+    },
     {
       "date": "2026-12-03",
       "startup": "Staria Technologies",
