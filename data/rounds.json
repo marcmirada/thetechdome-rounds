@@ -2,8 +2,23 @@
   "source": "The Tech Dome Monitor",
   "url": "https://thetechdome.com/monitor/",
   "license": "CC BY 4.0 (credit: The Tech Dome)",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "rounds": [
+    {
+      "date": "2026-12-11",
+      "startup": "AUMdrive",
+      "city": "Madrid",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 890000,
+      "stage": "pre-seed",
+      "lead_investors": [
+        "Next Tier GVC Gaesco"
+      ],
+      "other_investors": [],
+      "description": "Predicts net capital flows for investment funds and ETFs so asset managers can see inflows and redemptions before they happen.",
+      "story": null
+    },
     {
       "date": "2026-12-10",
       "startup": "ZeroPact",
@@ -19,6 +34,41 @@
         "1520 Innovation Fund (CTT, managed by Iberis Capital)"
       ],
       "description": "Calculates the environmental footprint of product catalogs and shipments and generates digital product passports.",
+      "story": null
+    },
+    {
+      "date": "2026-12-09",
+      "startup": "Airway Shield",
+      "city": "Santander",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 350000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Angels (Juan Roig)",
+        "MedNova",
+        "Proyectos Aguamarina"
+      ],
+      "description": "Single-use medical device that makes intubation easier and protects clinicians.",
+      "story": null
+    },
+    {
+      "date": "2026-12-09",
+      "startup": "Burger Index",
+      "city": "Madrid",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 3630000,
+      "stage": "seed",
+      "lead_investors": [
+        "Vision Ventures"
+      ],
+      "other_investors": [
+        "Sparking Capital",
+        "Optiscape"
+      ],
+      "description": "Collects live online data from food delivery and grocery platforms so brands can query prices, products and promotions by chat or API.",
       "story": null
     },
     {
