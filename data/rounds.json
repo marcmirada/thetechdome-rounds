@@ -2,7 +2,7 @@
   "source": "The Tech Dome Monitor",
   "url": "https://thetechdome.com/monitor/",
   "license": "CC BY 4.0 (credit: The Tech Dome)",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "rounds": [
     {
       "date": "2026-12-11",
@@ -34,6 +34,24 @@
         "1520 Innovation Fund (CTT, managed by Iberis Capital)"
       ],
       "description": "Calculates the environmental footprint of product catalogs and shipments and generates digital product passports.",
+      "story": null
+    },
+    {
+      "date": "2026-12-10",
+      "startup": "Hander VET",
+      "city": "Madrid",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 173000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Adrián Escabias Haro (Aticco Lab)"
+      ],
+      "other_investors": [
+        "Comillas Emprende",
+        "private investors"
+      ],
+      "description": "Home veterinary visits and the health paperwork needed to travel abroad with dogs and cats.",
       "story": null
     },
     {
