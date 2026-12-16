@@ -2,8 +2,26 @@
   "source": "The Tech Dome Monitor",
   "url": "https://thetechdome.com/monitor/",
   "license": "CC BY 4.0 (credit: The Tech Dome)",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "rounds": [
+    {
+      "date": "2026-12-15",
+      "startup": "Volis",
+      "city": "Porto",
+      "country": "Portugal",
+      "founders_from": null,
+      "amount_eur": 2600000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Lince Capital"
+      ],
+      "other_investors": [
+        "Mota-Engil Next",
+        "private investors"
+      ],
+      "description": "Builds AI-native digital systems tailored to business operations for companies in construction, logistics, energy and industry.",
+      "story": null
+    },
     {
       "date": "2026-12-11",
       "startup": "AUMdrive",
