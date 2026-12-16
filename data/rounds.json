@@ -2,8 +2,24 @@
   "source": "The Tech Dome Monitor",
   "url": "https://thetechdome.com/monitor/",
   "license": "CC BY 4.0 (credit: The Tech Dome)",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "rounds": [
+    {
+      "date": "2026-12-16",
+      "startup": "Logixs",
+      "city": null,
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": null,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Luis Abril",
+        "José Piñera Lucas"
+      ],
+      "description": "Designs and integrates AI solutions for large companies, with its own autonomous agent platform",
+      "story": null
+    },
     {
       "date": "2026-12-15",
       "startup": "Volis",
@@ -20,6 +36,191 @@
         "private investors"
       ],
       "description": "Builds AI-native digital systems tailored to business operations for companies in construction, logistics, energy and industry.",
+      "story": null
+    },
+    {
+      "date": "2026-12-15",
+      "startup": "ExpertGrain",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "founders_from": null,
+      "amount_eur": 450000,
+      "stage": "pre-seed",
+      "lead_investors": [
+        "Transatlantic Highway Ventures"
+      ],
+      "other_investors": [
+        "COREangels Lisbon"
+      ],
+      "description": "Market intelligence platform for grain and oilseed traders.",
+      "story": null
+    },
+    {
+      "date": "2026-12-15",
+      "startup": "NGL",
+      "city": "Madrid",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 2600000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "BeAble Capital"
+      ],
+      "other_investors": [
+        "CDTI Innovación",
+        "family offices"
+      ],
+      "description": "Makes a bacterial nanocellulose material that replaces leather in luxury goods.",
+      "story": null
+    },
+    {
+      "date": "2026-12-15",
+      "startup": "Zinco",
+      "city": "Madrid",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 23000000,
+      "stage": "series-a",
+      "lead_investors": [
+        "Left Lane Capital"
+      ],
+      "other_investors": [
+        "Concept Ventures"
+      ],
+      "description": "Buys Spanish accounting and advisory firms serving small businesses and moves them onto a shared AI platform.",
+      "story": null
+    },
+    {
+      "date": "2026-12-15",
+      "startup": "Sibill",
+      "city": "Milan",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 25600000,
+      "stage": "series-b",
+      "lead_investors": [
+        "CDP Venture Capital",
+        "Kfund"
+      ],
+      "other_investors": [
+        "Creandum",
+        "Keen Venture Partners",
+        "business angels"
+      ],
+      "description": "Accounting, cash management, invoicing and payments software for Italian small businesses and accounting firms.",
+      "story": null
+    },
+    {
+      "date": "2026-12-15",
+      "startup": "GraceX",
+      "city": "Rome",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 7000000,
+      "stage": "pre-seed",
+      "lead_investors": [
+        "United Ventures",
+        "Primo Capital",
+        "CDP Venture Capital"
+      ],
+      "other_investors": [
+        "Founders Future",
+        "Proximity Capital",
+        "Vento",
+        "Alecla7",
+        "Luiss Alumni 4 Growth",
+        "MI Capital",
+        "MamaVentures",
+        "Eureka! Venture",
+        "Riccardo Zacconi",
+        "Paolo Fois",
+        "Luca Ascani"
+      ],
+      "description": "Builds a private memory layer that company teams and AI models work from, with sensitive values masked.",
+      "story": null
+    },
+    {
+      "date": "2026-12-15",
+      "startup": "Loud Intelligence",
+      "city": null,
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 1500000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Encomenda",
+        "Faraday"
+      ],
+      "other_investors": [
+        "Dozen Investments",
+        "business angels"
+      ],
+      "description": "Adtech that matches brands with audio and video content by context instead of user data",
+      "story": null
+    },
+    {
+      "date": "2026-12-14",
+      "startup": "ARTIS",
+      "city": null,
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": null,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Danone Ventures"
+      ],
+      "other_investors": [],
+      "description": "Software that measures muscle and fat in routine CT scans to flag nutritional risk in patients.",
+      "story": null
+    },
+    {
+      "date": "2026-12-14",
+      "startup": "May One Technology",
+      "city": "Barcelona",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 280000,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Elephant Capital"
+      ],
+      "other_investors": [
+        "private investors"
+      ],
+      "description": "Device that services a motorcycle chain in under two minutes without tools.",
+      "story": null
+    },
+    {
+      "date": "2026-12-14",
+      "startup": "BioMixing",
+      "city": "Seville",
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 2000000,
+      "stage": "unspecified",
+      "lead_investors": [],
+      "other_investors": [
+        "Clave Capital",
+        "Axon",
+        "Fundalogy-Unicaja",
+        "business angels"
+      ],
+      "description": "University of Seville spin-off that makes aeration and mixing systems for bioreactors.",
+      "story": null
+    },
+    {
+      "date": "2026-12-13",
+      "startup": "Dr.Online",
+      "city": null,
+      "country": "Portugal",
+      "founders_from": null,
+      "amount_eur": null,
+      "stage": "unspecified",
+      "lead_investors": [
+        "Pixelmatters Ventures"
+      ],
+      "other_investors": [],
+      "description": "Online medical consultations and patient support programmes in Portugal, the UK and Ireland.",
       "story": null
     },
     {
