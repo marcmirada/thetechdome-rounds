@@ -2,8 +2,27 @@
   "source": "The Tech Dome Monitor",
   "url": "https://thetechdome.com/monitor/",
   "license": "CC BY 4.0 (credit: The Tech Dome)",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "rounds": [
+    {
+      "date": "2026-12-16",
+      "startup": "Starting Finance",
+      "city": "Rome",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 9100000,
+      "stage": "series-a",
+      "lead_investors": [
+        "Vertis"
+      ],
+      "other_investors": [
+        "CDP Venture Capital",
+        "Lumen Ventures",
+        "LMDV Capital"
+      ],
+      "description": "Financial and economic education and news for young people",
+      "story": null
+    },
     {
       "date": "2026-12-16",
       "startup": "Logixs",
