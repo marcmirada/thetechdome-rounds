@@ -2,8 +2,30 @@
   "source": "The Tech Dome Monitor",
   "url": "https://thetechdome.com/monitor/",
   "license": "CC BY 4.0 (credit: The Tech Dome)",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "rounds": [
+    {
+      "date": "2026-12-22",
+      "startup": "BionIT Labs",
+      "city": "Lecce",
+      "country": "Italy",
+      "founders_from": null,
+      "amount_eur": 6700000,
+      "stage": "series-a",
+      "lead_investors": [],
+      "other_investors": [
+        "CDP Venture Capital",
+        "Simest",
+        "Sefea Impact",
+        "Fondo per la Ricerca e l'Innovazione",
+        "Fondazione Tech e Biomedical",
+        "Eureka! Venture",
+        "RIF-T",
+        "Faro group (three investors)"
+      ],
+      "description": "Bionic hands for people with upper-limb difference and for humanoid and industrial robots",
+      "story": null
+    },
     {
       "date": "2026-12-16",
       "startup": "Starting Finance",
