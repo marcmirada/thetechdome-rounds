@@ -2,8 +2,21 @@
   "source": "The Tech Dome Monitor",
   "url": "https://thetechdome.com/monitor/",
   "license": "CC BY 4.0 (credit: The Tech Dome)",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "rounds": [
+    {
+      "date": "2026-12-23",
+      "startup": "Davant",
+      "city": null,
+      "country": "Spain",
+      "founders_from": null,
+      "amount_eur": 205000,
+      "stage": "pre-seed",
+      "lead_investors": [],
+      "other_investors": [],
+      "description": "Subscription app with an independent financial advisor built on AI, aimed at savers in Spain",
+      "story": null
+    },
     {
       "date": "2026-12-22",
       "startup": "BionIT Labs",
